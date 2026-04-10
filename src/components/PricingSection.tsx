@@ -5,24 +5,24 @@ import ScrollReveal from "./ScrollReveal";
 const plans = [
   {
     name: "Monthly",
-    price: "$49",
+    price: "₹499",
     period: "/mo",
     features: ["Full gym access", "Group classes", "Locker room", "Free WiFi"],
     popular: false,
   },
   {
     name: "Quarterly",
-    price: "$129",
+    price: "₹1200",
     period: "/3mo",
     features: ["Everything in Monthly", "1 personal training session", "Nutrition guide", "Priority booking"],
-    popular: true,
+    popular: false,
   },
   {
     name: "Yearly",
-    price: "$449",
+    price: "₹12000",
     period: "/yr",
     features: ["Everything in Quarterly", "Unlimited PT sessions", "Merchandise kit", "VIP lounge access"],
-    popular: false,
+    popular: true,
   },
 ];
 
